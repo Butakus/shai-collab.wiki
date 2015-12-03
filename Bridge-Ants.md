@@ -9,7 +9,7 @@ We are Koan group 8B of the ShanghAI lectures 2015.
 
 Our plan is to create a simulation of collective ant behavior. You will find more information on the following pages:
 
-1. [Main ideas]
-2. [Related work]
-3. [Plan]
-4. [First implementation]
+1. [Main ideas](Main-ideas)
+2. [Related work](Related-work)
+3. [Plan](Plan)
+4. [First implementation](First-implementation)
