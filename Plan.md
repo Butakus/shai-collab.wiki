@@ -16,7 +16,7 @@ Third: the agent has to avoid collisions. This is the one simple behavior rule w
 Locomotion: The actual motor movement is done with the information set in the behavior rules. Each agent has to be able to adjust its alignment and its position by itself.
 
 
-# ambitious behavior
+# More ambitious behavior
 
 TODO: bridge building, pheromone trail tracking, and so on...
 
