@@ -7,6 +7,8 @@ For compiling main.cpp
 `g++ -c main.cpp`
 `g++ main.o -o sfml-app -lsfml-graphics -lsfml-window -lsfml-system`
 
+You will find the code in this repository.
+
 Starting the program with
 `./sfml-app`
 
