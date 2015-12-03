@@ -60,3 +60,7 @@ In order to provoke a change in the behavior of the swarm:
 ● ability to recognize reachable areas and non­reachable areas.
 
 ● simple obstacles
+
+## First implementation
+
+We created our first running prototype, which simulating random movement from ants. This basic implementation shows a 2D environment, which was programmed in C++ with the SFML graphics library. With this basic approach, we can start quickly 
