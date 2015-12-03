@@ -4,7 +4,6 @@ We are Koan group 8B of the ShanghAI lectures 2015.
 
 ### Group members
 * David Ranjbare Rizi
-* Jose Carlos Castillo Montoya
 * Francisco Miguel Moreno Olivo
 * Philipp Seiter
 * Jan-Christopher Pien
