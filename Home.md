@@ -1,6 +1,6 @@
 # Bridge ants
 
-We are Koan group 8B of the ShanghAI lectures 2015.
+We are Kōan group 8B of the ShanghAI lectures 2015.
 
 ### Group members
 * David Ranjbare Rizi
