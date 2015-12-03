@@ -19,3 +19,14 @@ Locomotion: The actual motor movement is done with the information set in the be
 # ambitious behavior
 
 TODO: bridge building, pheromone trail tracking, and so on...
+
+
+# The external stimuli and the environment
+
+In order to provoke a change in the behavior of the swarm:
+* food
+* predators
+* pheromones of other ants
+* options to build bridge
+* ability to recognize reachable areas and non-reachable areas.
+* simple obstacles
