@@ -1,4 +1,4 @@
-The basic#  swarm behavior
+# The basic swarm behavior
 
 The goal is to implement a basic swarm behavior for our entities. We identified three major components for our agents. 
 
