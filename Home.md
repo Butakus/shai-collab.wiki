@@ -9,7 +9,9 @@ We are Kōan group 8B of the ShanghAI lectures 2015.
 * Philipp Seiter
 * Jan-Christopher Pien
 
-Our plan is to create a simulation of collective ant behavior. You will find more information on the following pages:
+We created a simulation of collective ant behavior.
+[Here you can try it out!](http://truffletest.de/)
+You will find more information on the following pages:
 
 ## Table of contents
 
