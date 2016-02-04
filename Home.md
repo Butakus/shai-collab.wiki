@@ -5,7 +5,7 @@ We are Kōan group 8B of the ShanghAI lectures 2015.
 ### Group members
 * David Ranjbare Rizi
 * Francisco Miguel Moreno Olivo
-* Arturo Arranz Mateo
+* _Arturo Arranz Mateo_
 * Philipp Seiter
 * Jan-Christopher Pien
 
@@ -17,3 +17,4 @@ Our plan is to create a simulation of collective ant behavior. You will find mor
 2. [Related work](2-Related-work)
 3. [Plan](3-Plan)
 4. [First implementation](4-First-implementation)
+5. [Future plans](5-Future-plans)
