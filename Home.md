@@ -17,4 +17,5 @@ Our plan is to create a simulation of collective ant behavior. You will find mor
 2. [Related work](2-Related-work)
 3. [Plan](3-Plan)
 4. [First implementation](4-First-implementation)
-5. [Future plans](5-Future-plans)
+5. [Second implementation](5-Second-implementation)
+6. [Future plans](6-Future-plans)
