@@ -22,4 +22,5 @@ The behavior selection is based on simple "_when_ p _then_ a"-rules. We implemen
 ### Finding a path
 The effector, which interacts with the environment and completes the feedback loop relies mostly on the NavMeshAgent-component of Unity. The ants behavior essentially consists of moving from position a to position b. Unity takes care of the path finding algorithm as well as the collision avoidance with other dynamic objects. 
 
-## 
+## Further comments
+The rendering of the food chunks and the pheromones are as accurate as possible. The evaporation time and the size of the food chunks are consistent with the actual values of the simulation. However there is no relation to real ant colonies, which may have completely different configurations.
