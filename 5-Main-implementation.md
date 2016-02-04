@@ -1,4 +1,6 @@
 The source code of the implementation based on the Unity framework can be found here: [GitHub](https://github.com/Ipsider/EggplantColony)
+A WebGL build is available here: [Ant Colony Simulation](http://truffletest.de/)
+Please note, that the loading time can be longer than usual.
 
 ## Unity
 
