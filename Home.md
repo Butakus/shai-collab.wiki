@@ -19,5 +19,5 @@ You will find more information on the following pages:
 2. [Related work](2-Related-work)
 3. [Plan](3-Plan)
 4. [First implementation](4-First-implementation)
-5. [Second implementation](5-Second-implementation)
+5. [Main implementation](5-Main-implementation)
 6. [Future plans](6-Future-plans)
